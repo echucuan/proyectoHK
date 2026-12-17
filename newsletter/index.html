@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="es-MX">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>Hyper-K | Newsletter</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --paper: #f4f3ee;
+      --white: #fffefb;
+      --ink: #172e29;
+      --muted: #50635b;
+      --line: #d7ded5;
+      --green: #0d3d34;
+      --lime: #dcf4a8;
+      font-family: "Segoe UI", system-ui, sans-serif;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--paper); color: var(--ink); line-height: 1.58; }
+    .shell { width: min(100% - 2rem, 68rem); margin-inline: auto; }
+    .masthead {
+      color: var(--white);
+      background: radial-gradient(ellipse at 96% 25%, #246957, transparent 48%), var(--green);
+      padding-block: 1.3rem 3.5rem;
+    }
+    .mastline {
+      display: flex; flex-wrap: wrap; justify-content: space-between; gap: .5rem 1rem;
+      align-items: center; border-bottom: 1px solid #ffffff55; padding-bottom: .85rem;
+    }
+    .brand, .section-label, .tag {
+      font-size: .78rem; font-weight: 750; letter-spacing: .1em; text-transform: uppercase;
+    }
+    .mastline time, .edition { font-size: .9rem; color: #e0f0e6; }
+    h1, h2, h3, p { margin: 0; }
+    h1, h2 { font-family: Georgia, serif; font-weight: 500; line-height: 1.05; }
+    h1 { font-size: clamp(2.5rem, 1.55rem + 5vw, 6rem); letter-spacing: -.06em; margin: 2rem 0 .75rem; }
+    .deck { font-size: 1.06rem; max-width: 43rem; color: #e0f0e6; }
+    nav { display: flex; gap: .55rem 1.3rem; flex-wrap: wrap; margin-top: 1.4rem; }
+    a { color: inherit; text-underline-offset: .23em; }
+    a:focus-visible { outline: 2px solid currentColor; outline-offset: 4px; }
+    nav a { color: var(--lime); font-weight: 700; }
+    main { padding-block: 2.25rem 3.25rem; }
+    main > section + section { margin-top: 2.6rem; padding-top: 2.2rem; border-top: 1px solid #b9c8bb; }
+    .section-label { color: #466456; margin-bottom: .45rem; }
+    h2 { font-size: clamp(1.7rem, 1.35rem + 2vw, 3rem); letter-spacing: -.035em; margin-bottom: 1.15rem; }
+    h3 { font-size: 1.11rem; line-height: 1.3; }
+    .lead {
+      background: #e8f1df; border-left: .28rem solid #468061; padding: 1.25rem 1.4rem;
+      border-radius: 0 .6rem .6rem 0; margin-bottom: 1rem;
+    }
+    .lead h3, .card h3 { margin-bottom: .45rem; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 18rem), 1fr)); gap: .85rem; }
+    .card { padding: 1.15rem 1.25rem; border: 1px solid var(--line); border-radius: .65rem; background: var(--white); }
+    .tag { display: inline-block; margin-bottom: .65rem; padding: .17rem .5rem; border-radius: .25rem; background: #f4e6bc; color: #594014; }
+    .tag.info { background: #e6edfa; color: #264b73; }
+    .source { margin-top: .7rem; color: var(--muted); font-size: .88rem; }
+    footer { border-top: 1px solid var(--line); padding-block: 1.05rem 1.35rem; color: var(--muted); font-size: .88rem; }
+    @media print {
+      body, .masthead, .card, .lead { background: white; color: #111; }
+      .deck, .mastline time, .edition { color: #333; }
+      nav { display: none; }
+      .card, .lead { break-inside: avoid; }
+    }
+  </style>
+</head>
+<body>
+  <header class="masthead">
+    <div class="shell">
+      <div class="mastline">
+        <span class="brand">Hyper-Kamiokande</span>
+        <span class="edition">Edición pública de muestra</span>
+      </div>
+      <h1>Newsletter de Hyper-K</h1>
+      <p class="deck">La participación de México y una mirada al proyecto internacional de neutrinos.</p>
+      <nav aria-label="Secciones del newsletter">
+        <a href="#mexico">México y colaboración internacional</a>
+        <a href="#general">Generalidades del proyecto</a>
+      </nav>
+    </div>
+  </header>
+  <main class="shell">
+    <section id="mexico" aria-labelledby="titulo-mexico">
+      <p class="section-label">México</p>
+      <h2 id="titulo-mexico">Colaboración internacional</h2>
+      <article class="lead">
+        <h3>Ingeniería mexicana para sensores que viajarán a Japón</h3>
+        <p>Estudiantes y profesores del Tec desarrollaron prototipos de empaque y soportes para transportar sensores de Hyper-Kamiokande. El trabajo reunió a los campus Aguascalientes, Guadalajara, Sinaloa y Sonora Norte.</p>
+        <p class="source"><a href="https://conecta.tec.mx/es/noticias/aguascalientes/educacion/hyper-kamiokande-empaque-neutrinos-japon-tecnologia">Conecta Tec · febrero de 2025</a></p>
+      </article>
+      <div class="grid">
+        <article class="card">
+          <span class="tag info">Colaboración</span>
+          <h3>Participación del Tec Sinaloa</h3>
+          <p>Edgar Chucuan y Saúl Cuen participaron en el trabajo internacional de instrumentación de Hyper-Kamiokande.</p>
+          <p class="source"><a href="https://conecta.tec.mx/es/noticias/sinaloa/educacion/desde-japon-profesores-tec-sin-colaboran-en-proyecto-de-particulas">Conecta Tec · diciembre de 2024</a></p>
+        </article>
+      </div>
+    </section>
+    <section id="general" aria-labelledby="titulo-general">
+      <p class="section-label">Hyper-K</p>
+      <h2 id="titulo-general">Generalidades del proyecto</h2>
+      <div class="grid">
+        <article class="card">
+          <span class="tag info">Detector</span>
+          <h3>Un observatorio subterráneo en Japón</h3>
+          <p>Hyper-K usará un tanque de agua ultrapura para registrar la luz de Cherenkov producida por partículas cargadas tras interacciones de neutrinos.</p>
+          <p class="source"><a href="https://www-sk.icrr.u-tokyo.ac.jp/en/hk/about/detector/">Hyper-Kamiokande · Detector</a></p>
+        </article>
+        <article class="card">
+          <span class="tag info">Programa científico</span>
+          <h3>Neutrinos de laboratorio y del cosmos</h3>
+          <p>El experimento estudiará las oscilaciones de neutrinos con el haz de J-PARC y observará neutrinos de fuentes naturales, como el Sol y las supernovas.</p>
+          <p class="source"><a href="https://www-sk.icrr.u-tokyo.ac.jp/en/hk/about/outline/">Hyper-Kamiokande · Descripción general</a></p>
+        </article>
+      </div>
+    </section>
+  </main>
+  <footer><p class="shell">Newsletter de seguimiento · Edición de muestra basada en fuentes públicas.</p></footer>
+</body>
+</html>
